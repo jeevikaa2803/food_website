@@ -1,0 +1,105 @@
+.login-container{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.bg-video{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+.overlay{
+    position: relative;
+    padding: 10px;
+    width: 150%;
+    z-index: 1;
+    height: 300%;
+    display: grid;
+    left: 60%;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+}
+.overlay:hover{
+     background: rgba(0,0,0,0.5);
+      box-shadow:  10px 10px 10px thistle;
+}
+.login-title{
+    display: grid;
+    font-size: 30px;
+    animation: fadeInDown 2s;
+}
+.login-title:hover{
+    color: gold;
+    transform: scale(1.1);
+   box-shadow:  5px 5px 5px lightblue;
+}
+.login-button{
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    left: 40%;
+    width: 120px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    border: none;
+    background: orange;
+    color: white;
+    cursor: pointer;
+    letter-spacing: 2px;
+    font-weight: bold;
+    border-radius: 5px;
+    animation: fadeInUp 2s;
+    border: 5px solid transparent;
+    bottom: 5px;
+    margin-left: 4px;
+}
+.login-button:hover{
+    color: brown;
+    border: 3px solid white;
+    transform: scale(1.1);
+    text-decoration: double;
+}
+.img-src{
+    box-shadow:  6px 6px 6px wheat;
+    border-radius: 50%;
+    margin-top: 5px;
+    margin-left: 30%;
+    animation: spin 2s infinite linear;
+    animation-play-state: running;
+}
+.img-src:hover{
+    animation-play-state: paused;
+    transform: scale(1);
+}
+@keyframes fadeInDown{
+    from{
+          opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeInUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
